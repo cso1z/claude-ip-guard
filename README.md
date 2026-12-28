@@ -146,6 +146,10 @@ cat ~/.cache/claude-ip-guard/ip-guard-$(date '+%Y-%m-%d').log
 
 编辑 `~/.claude/scripts/ip-guard-lib.sh`（项目级安装则是 `.claude/scripts/ip-guard-lib.sh`），在 `BLOCKED_COUNTRIES` 数组中增减 ISO 代码即可，无需重新安装。
 
+**Q：Hook 拦截了请求，就说明账号被封了吗？**
+
+不能据此判断。Hook 根据本地规则决定是否放行请求，不能查询账号的停用状态。请先核对 Claude 的账号提示和官方邮件。若确认账号被停用，可查看[官方申诉说明](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals)。涉及已付费但未能使用的时段，可另查[退款流程](https://support.claude.com/en/articles/12386328-request-a-refund-for-a-paid-claude-plan)，或用[社区清单](https://github.com/thkbaldpsychologist/claude-survival-kit/blob/main/skills/claude-chargeback/SKILL.md)核对收据与停用时间。
+
 ## 贡献
 
 欢迎提交 Issue 和 Pull Request。
